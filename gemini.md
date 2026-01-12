@@ -1,0 +1,1 @@
+use arial font, typography single space, 12 pt font size
